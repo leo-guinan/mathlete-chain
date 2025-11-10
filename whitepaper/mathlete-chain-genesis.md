@@ -61,9 +61,7 @@ Each research artifact (paper, model, dataset, simulation) becomes a **Mathlete 
 
 Each token begins with an uncertainty supply curve:
 
-\[
-P_0 = k \times \frac{\tau_0}{\sigma_0}
-\]
+$$P_0 = k \times \frac{\tau_0}{\sigma_0}$$
 
 where lower uncertainty (σ) and higher trust (τ) produce higher perceived informational value.
 
@@ -95,9 +93,7 @@ When a validator's replication succeeds:
 
 Validators receive recognition weight:
 
-\[
-R_i \propto \frac{\Delta \tau_i}{\gamma_i}
-\]
+$$R_i \propto \frac{\Delta \tau_i}{\gamma_i}$$
 
 rewarding those who stabilize knowledge efficiently.
 
@@ -111,9 +107,7 @@ Each MLT is not an asset—it's a time series of trust.
 
 The model follows the temporal compounding logic introduced in the Proximity to the Future Fund:
 
-\[
-F_{t+1} = F_t(1 + \lambda(\alpha_t + \beta_t - \gamma_t))
-\]
+$$F_{t+1} = F_t(1 + \lambda(\alpha_t + \beta_t - \gamma_t))$$
 
 - **αₜ** — Temporal Alpha: the verified rate of insight per unit time.
 
@@ -123,11 +117,9 @@ F_{t+1} = F_t(1 + \lambda(\alpha_t + \beta_t - \gamma_t))
 
 The compounded understanding after n epochs:
 
-\[
-U_n = U_0 \prod_{i=0}^{n} (1 + F_i L_i)
-\]
+$$U_n = U_0 \prod_{i=0}^{n} (1 + F_i L_i)$$
 
-where \(L_i\) represents trust leverage—how well the community's belief amplifies coherence.
+where $L_i$ represents trust leverage—how well the community's belief amplifies coherence.
 
 As a research claim moves through time, its informational value compounds when α + β > γ, and decays when entropy dominates.
 
@@ -151,7 +143,7 @@ Periodic governance cycles allocate attention and computational resources to pro
 
 ### Treasury Mechanics
 
-Pods can distribute grants or compute credits based on \(\Delta U_n\)—actual epistemic progress.
+Pods can distribute grants or compute credits based on $\Delta U_n$—actual epistemic progress.
 
 ---
 
@@ -159,33 +151,25 @@ Pods can distribute grants or compute credits based on \(\Delta U_n\)—actual e
 
 ### A. Foresight Efficiency
 
-\[
-F_t = \frac{V_t}{T_t C_t}
-\]
+$$F_t = \frac{V_t}{T_t C_t}$$
 
 Quantifies verified value per unit of verification time and capital deployed.
 
 ### B. Trust-Leverage Function
 
-\[
-L_t = L_0(1 + k(\tau_t - \tau_{eq}))
-\]
+$$L_t = L_0(1 + k(\tau_t - \tau_{eq}))$$
 
 As trust rises above equilibrium, leverage increases, amplifying informational yield.
 
 ### C. Time Violence Metric
 
-\[
-TV_t = \gamma_t T_t (1 - \tau_t)
-\]
+$$TV_t = \gamma_t T_t (1 - \tau_t)$$
 
 Measures coordination pain: how much entropy multiplies through delay and distrust.
 
 ### D. Stability Conditions
 
-\[
-\alpha_t + \beta_t > \gamma_t \quad \text{and} \quad \tau_t > \tau_{eq}
-\]
+$$\alpha_t + \beta_t > \gamma_t \quad \text{and} \quad \tau_t > \tau_{eq}$$
 
 Knowledge compounds only when cooperation outweighs chaos.
 
@@ -297,7 +281,7 @@ class MathleteToken:
 
    - Failure: γ↑, entropy increases
 
-5. **Validator reward** calculated: \(R_i \propto \Delta\tau_i / \gamma_i\)
+5. **Validator reward** calculated: $R_i \propto \Delta\tau_i / \gamma_i$
 
 ### Oracle Integration
 
@@ -361,33 +345,23 @@ See `data/mathlete_lifecycle_simulation.py` for a complete simulation of MLT tok
 
 1. **Foresight Efficiency:**
 
-   \[
-   F_t = \frac{V_t}{T_t C_t}
-   \]
+   $$F_t = \frac{V_t}{T_t C_t}$$
 
 2. **Recursive Compounding:**
 
-   \[
-   F_{t+1} = F_t(1 + \lambda(\alpha_t + \beta_t - \gamma_t))
-   \]
+   $$F_{t+1} = F_t(1 + \lambda(\alpha_t + \beta_t - \gamma_t))$$
 
 3. **Trust-Leverage Relationship:**
 
-   \[
-   L_t = L_0(1 + k(\tau_t - \tau_{eq}))
-   \]
+   $$L_t = L_0(1 + k(\tau_t - \tau_{eq}))$$
 
 4. **Total Compounded Understanding:**
 
-   \[
-   U_n = U_0 \prod_{i=0}^{n} (1 + F_i L_i)
-   \]
+   $$U_n = U_0 \prod_{i=0}^{n} (1 + F_i L_i)$$
 
 5. **Time Violence (Coordination Debt):**
 
-   \[
-   TV_t = \gamma_t T_t (1 - \tau_t)
-   \]
+   $$TV_t = \gamma_t T_t (1 - \tau_t)$$
 
 ### Running the Simulation
 

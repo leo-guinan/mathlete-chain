@@ -27,13 +27,11 @@ These principles mirror the economic structure already validated in simulation�
 
 ### 1. Minting Rule (Growth Phase)
 
-At each epoch \(t\):
+At each epoch $t$:
 
-\[
-\text{Mint}_{t+1} = S_t \cdot F_t \cdot L_t
-\]
+$$\text{Mint}_{t+1} = S_t \cdot F_t \cdot L_t$$
 
-where \(S_t\) is circulating supply.
+where $S_t$ is circulating supply.
 
 This reflects the verified productivity of the network. The more foresight efficiency and trust leverage increase, the more supply is minted. However, this growth is bounded by capital and coherence conditions defined in Appendix A of the parent model.
 
@@ -41,17 +39,13 @@ This reflects the verified productivity of the network. The more foresight effic
 
 Burns are triggered automatically when systemic entropy or trust instability rises:
 
-\[
-\text{Burn}_{t+1} = S_t \cdot TV_t = S_t \cdot \gamma_t T_t (1 - \tau_t)
-\]
+$$\text{Burn}_{t+1} = S_t \cdot TV_t = S_t \cdot \gamma_t T_t (1 - \tau_t)$$
 
 This acts as a self-correcting feedback loop, ensuring that expansion never outpaces understanding.
 
 ### 3. Net Supply Equation
 
-\[
-S_{t+1} = S_t + S_t(F_t L_t - \gamma_t T_t(1 - \tau_t))
-\]
+$$S_{t+1} = S_t + S_t(F_t L_t - \gamma_t T_t(1 - \tau_t))$$
 
 The total token supply evolves endogenously—increasing during stable foresight and contracting during volatile phases.
 
@@ -61,11 +55,9 @@ The total token supply evolves endogenously—increasing during stable foresight
 
 Validator or pod rewards are determined by the Trust-Leverage relationship:
 
-\[
-R_i \propto L_t = L_0(1 + k(\tau_t - \tau_{eq}))
-\]
+$$R_i \propto L_t = L_0(1 + k(\tau_t - \tau_{eq}))$$
 
-Validators maintaining high coherence (\(\tau_t > \tau_{eq}\)) receive increased yield.
+Validators maintaining high coherence ($\tau_t > \tau_{eq}$) receive increased yield.
 
 Low-trust or misaligned pods experience diminishing returns, reducing incentive for reckless acceleration.
 
@@ -75,11 +67,11 @@ This creates a trust gradient that naturally stabilizes network behavior.
 
 ## V. Temporal Policy Layer
 
-The learning rate (\(\lambda\)) and sensitivity constant (\(k\)) dynamically adjust based on time-violence trends:
+The learning rate ($\lambda$) and sensitivity constant ($k$) dynamically adjust based on time-violence trends:
 
-- If \(TV_t\) rises: \(\lambda \downarrow\) (network slows learning rate)
+- If $TV_t$ rises: $\lambda \downarrow$ (network slows learning rate)
 
-- If \(F_t\) and \(\tau_t\) rise while \(TV_t \downarrow\): \(\lambda \uparrow\)
+- If $F_t$ and $\tau_t$ rise while $TV_t \downarrow$: $\lambda \uparrow$
 
 This forms an adaptive monetary policy: speed is modulated to maintain coherent progress.
 
@@ -89,11 +81,9 @@ This forms an adaptive monetary policy: speed is modulated to maintain coherent 
 
 Unlike conventional crypto systems with arbitrary issuance or halving schedules, $PROX derives all monetary behavior from observable state variables. The supply path is mathematically forecastable:
 
-\[
-E[S_t] = S_0 \prod_{i=0}^{t} (1 + F_i L_i - \gamma_i T_i(1 - \tau_i))
-\]
+$$E[S_t] = S_0 \prod_{i=0}^{t} (1 + F_i L_i - \gamma_i T_i(1 - \tau_i))$$
 
-Because \(F_t\), \(L_t\), \(\tau_t\), and \(\gamma_t\) are bounded within empirically measured ranges, the token's long-term inflation and deflation curves are predictable.
+Because $F_t$, $L_t$, $\tau_t$, and $\gamma_t$ are bounded within empirically measured ranges, the token's long-term inflation and deflation curves are predictable.
 
 ---
 
@@ -102,10 +92,10 @@ Because \(F_t\), \(L_t\), \(\tau_t\), and \(\gamma_t\) are bounded within empiri
 | Layer | Mechanism | Example Technology |
 |-------|-----------|-------------------|
 | **Core Logic** | On-chain Temporal Compounding Engine (A1–A10 equations) | Solidity / Move module |
-| **Trust Oracle Layer** | Off-chain and on-chain data aggregation for \(\tau_t, \gamma_t\) | Chainlink, subDAO attestation |
+| **Trust Oracle Layer** | Off-chain and on-chain data aggregation for $\tau_t, \gamma_t$ | Chainlink, subDAO attestation |
 | **Pod Architecture** | Each pod = subDAO validating its foresight efficiency | Cosmos SDK / Optimism Superchain |
-| **Treasury Module** | Tracks \(U_n\); funds long-term R&D or retroactive public goods | Superfluid, Sablier, Gnosis Safe |
-| **Governance** | Weighted by \(\tau_t^2\) to privilege coherence over capital | Snapshot + reputation staking |
+| **Treasury Module** | Tracks $U_n$; funds long-term R&D or retroactive public goods | Superfluid, Sablier, Gnosis Safe |
+| **Governance** | Weighted by $\tau_t^2$ to privilege coherence over capital | Snapshot + reputation staking |
 
 ---
 
@@ -113,11 +103,11 @@ Because \(F_t\), \(L_t\), \(\tau_t\), and \(\gamma_t\) are bounded within empiri
 
 Sensitivity analysis results (20+ parameter sweeps) demonstrated:
 
-- **High foresight efficiency** with low volatility at \(\alpha_{ref} = 10\), capital cap \(= 0.3\), and \(\rho = 0.1\).
+- **High foresight efficiency** with low volatility at $\alpha_{ref} = 10$, capital cap $= 0.3$, and $\rho = 0.1$.
 
-- **Lowest time violence** (best stability) at \(\alpha_{ref} = 20\), same capital cap.
+- **Lowest time violence** (best stability) at $\alpha_{ref} = 20$, same capital cap.
 
-- **A balanced operating range**: \(\alpha_{ref} \approx 15\), capital cap 0.3–0.5, \(\rho \approx 0.1\text{–}0.2\).
+- **A balanced operating range**: $\alpha_{ref} \approx 15$, capital cap 0.3–0.5, $\rho \approx 0.1\text{–}0.2$.
 
 These findings directly translate to token policy parameters for minting, leverage multipliers, and adaptive burn rates.
 

@@ -187,29 +187,24 @@ The Mathlete Chain uses the Temporal Compounding Model from the Proximity to the
 ### Core Equations
 
 **Foresight Efficiency:**
-\[
-F_t = \frac{V_t}{T_t \cdot C_t}
-\]
+
+$$F_t = \frac{V_t}{T_t \cdot C_t}$$
 
 **Recursive Compounding:**
-\[
-F_{t+1} = F_t(1 + \lambda(\alpha_t + \beta_t - \gamma_t))
-\]
+
+$$F_{t+1} = F_t(1 + \lambda(\alpha_t + \beta_t - \gamma_t))$$
 
 **Trust-Leverage:**
-\[
-L_t = L_0(1 + k(\tau_t - \tau_{eq}))
-\]
+
+$$L_t = L_0(1 + k(\tau_t - \tau_{eq}))$$
 
 **Compounded Understanding:**
-\[
-U_n = U_0 \prod_{i=0}^{n} (1 + F_i \cdot L_i)
-\]
+
+$$U_n = U_0 \prod_{i=0}^{n} (1 + F_i \cdot L_i)$$
 
 **Time Violence:**
-\[
-TV_t = \gamma_t \cdot T_t \cdot (1 - \tau_t)
-\]
+
+$$TV_t = \gamma_t \cdot T_t \cdot (1 - \tau_t)$$
 
 See `whitepaper/appendix-mathematical-foundations.md` for detailed derivations.
 
